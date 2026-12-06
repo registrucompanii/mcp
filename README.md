@@ -146,6 +146,25 @@ data and higher limits; the connection uses the plan you already have. Every
 answer ends with what it cost and what is left. Plans and prices:
 https://registrucompanii.ro/pricing
 
+## Data about people: sources, legal basis, opt-out
+
+Some answers include personal data that appears in a business context: the
+names of a company's shareholders and administrators, and the business contact
+channels (phone, email, website) on file for an active company.
+
+- **Sources:** the Trade Register (ONRC open data on data.gov.ro), ANAF (the
+  phone a company declared at fiscal registration), the company's own website,
+  and public business listings such as Google Places.
+- **Legal basis:** legitimate interest, Article 6(1)(f) GDPR (checking
+  suppliers and customers, due diligence, business prospecting), under a
+  legitimate interest assessment with data minimisation. Contact details are
+  shown only for active companies.
+- **Opt out:** anyone listed can object or ask for removal at
+  https://registrucompanii.ro/support/data-rights or by email to
+  contact@registrucompanii.ro. Approved removals apply to the website and to
+  this server alike.
+- **Details:** https://registrucompanii.ro/legal/privacy
+
 ## Support
 
 Email support@registrucompanii.ro with the `request_id` from the response.
