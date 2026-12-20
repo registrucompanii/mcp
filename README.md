@@ -98,12 +98,6 @@ codex mcp login registrucompanii
 }
 ```
 
-### Gemini CLI
-
-```bash
-gemini mcp add --transport http registrucompanii https://api.registrucompanii.ro/public/mcp
-```
-
 ### Any other MCP client, or with an API key
 
 Add an HTTP (Streamable HTTP) server with the URL above. If the client can't
