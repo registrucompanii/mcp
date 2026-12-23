@@ -29,6 +29,7 @@ Ask in your own words; the AI app picks the tools.
 - "Which are the 10 largest construction companies in Brasov county by turnover?"
 - "Which public contracts did it win last year, and who were the buyers?"
 - "Which IT companies were registered in Cluj this week?"
+- "Which open public tenders could my company bid for, and what do they require?"
 
 ## Connect
 
@@ -53,8 +54,8 @@ Or add it by hand: **Settings → Connectors → Add custom connector**, name it
 
 ### Claude Code
 
-The plugin adds the server plus four research skills (supplier check, due
-diligence, new-company prospects, market overview):
+The plugin adds the server plus five research skills (supplier check, due
+diligence, new-company prospects, market overview, tender opportunities):
 
 ```bash
 claude plugin marketplace add registrucompanii/claude-plugin
@@ -117,6 +118,10 @@ as `Authorization: Bearer <key>`. Never put the key in the URL.
 | `get_financials` | Annual financial statements over the years |
 | `get_company_timeline` | Dated history: registry changes, tax status, insolvency, court cases |
 | `get_procurement` | Public contracts won |
+| `search_tenders` | Open public tenders by words, CPV code, county, value and deadline, or only the ones added since a date |
+| `get_tender` | One tender in full: lots, requirements, documents, past winners |
+| `find_tenders_for_company` | Open tenders that may fit a company, with the reasons |
+| `list_upcoming_tenders` | What public buyers plan to buy next: yearly plans, consultations, yearly repeats |
 | `get_company_people` | Shareholders and administrators |
 | `get_company_contacts` | Contact details |
 | `list_new_companies` | Newly registered companies by date, county and CAEN |
